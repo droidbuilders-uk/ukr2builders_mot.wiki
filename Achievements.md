@@ -10,3 +10,5 @@ Achievements are a bit of fun within the club. Some of them have actual badges a
 * _Ultimate Faceplant_: Faceplanted someone elses droid.
 * _Surviving Sam_: Your droid survived having Sam drive it.
 * _Walk of Shame_: Droid fails mid event and has to be pushed home.
+
+Achievements can be added to a member by either an MOT officer or an Admin.
