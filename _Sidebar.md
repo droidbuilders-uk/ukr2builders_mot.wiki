@@ -1,2 +1,2 @@
 * [[Home]]
-* [[User Manual]]
+* [[MOT Officer Manual]]
