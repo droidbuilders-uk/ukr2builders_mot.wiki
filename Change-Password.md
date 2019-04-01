@@ -1,0 +1,1 @@
+From here you can update your password. You must also re-accept the Privacy Policy
