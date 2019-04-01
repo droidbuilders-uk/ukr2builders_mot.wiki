@@ -1,5 +1,6 @@
 * [[Logging in]]
 * [[Your Profile]]
+* [[Events]]
 * [[Change Password]]
 * [[Leaderboard]]
 * [[Topps Droids]]
