@@ -6,7 +6,9 @@ This software was put in place to keep track of all the details, as the original
 
 Since the original version that just kept track of the MOT specific details, it has been expanded to become a portal for builders to keep track of club events (and charity raised at the events), 'achievements' they have gained, and their times on the UK driving course.
 
-* [[User Manual]]
+* [[End User Manual]]
+* [[MOT Officer Manual]]
+* [[Site Admin Manual]]
 * [[MOT Procedure]]
 
 [http://astromech.info](astromech.info)
