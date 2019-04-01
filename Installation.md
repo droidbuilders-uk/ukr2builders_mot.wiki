@@ -1,0 +1,1 @@
+For installation, you need a host with MySQL and PHP 5.6
