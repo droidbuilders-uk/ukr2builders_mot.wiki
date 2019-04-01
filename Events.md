@@ -1,1 +1,1 @@
-Events
+The Events page allows members to view all the events and the charity amounts collected at them.
