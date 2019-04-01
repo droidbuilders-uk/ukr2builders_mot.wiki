@@ -1,1 +1,7 @@
 * [[Logging in]]
+* [[Your Profile]]
+* [[Change Password]]
+* [[Leaderboard]]
+* [[Topps Droids]]
+* [[Droid statistics]]
+* [[Privacy Policy]]
