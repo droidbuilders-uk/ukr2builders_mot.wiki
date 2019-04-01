@@ -6,6 +6,6 @@ The MOT portal offers the ability to keep track of not only a droid's MOT and PL
 * [[Adding a member]]
 * [[Adding a droid]]
 * [[Submitting an MOT]]
-* [[Events]] 
+* [[Administrating Events]] 
 * [[Achievements]]
 * [[Leaderboard]]
