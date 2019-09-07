@@ -8,3 +8,7 @@
 * [[PLI configuration]]
 * [[Member Map]]
 * [[Leaderboard]]
+
+--
+
+* [[Installing]]
