@@ -20,8 +20,10 @@ If that all works, you should now be able to access the system.
 
 Initial credentials to use are:
 
+```
 Username: mot@astromech.net
 Password: r2builders
+```
 
 This account will give you full access to the system.
 
