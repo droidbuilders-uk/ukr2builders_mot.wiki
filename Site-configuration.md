@@ -18,8 +18,17 @@ At the bottom, you can also turn on and off functionality for the site. The opti
 This option will turn on the events page. Here you can add events and mark members as in attendance. Events will also keep track of any money raised for charity.
 
 ### ACHIEVEMENTS
+Give members achievements. Can be both bad and good (faceplant, or hospital visit).
+
 ### TOPPS
+Designed for the UK's Topps card runs.
+
 ### DRIVING_COURSE
+The UK club have a driving skills course. This allows the times to be stored against a member.
+
 ### SEND_EMAILS
+Do you want to have the site send out emails when droids are added or member details are updated?
+
 ### INSURANCE
+Can also be used for any membership fees, but this will keep track of Public Liability Insurance details. Also allows for a cover note to be downloaded, personalised for the member and only available if payment is up to date.
 ￼	￼	￼	￼	￼	￼
