@@ -13,7 +13,7 @@ On this page you can view all the details held by the club
 * _Last Updated_: When the members details were last updated
 * _ID Link_: QR Code and ID link for PLI status, to be displayed on members badge
 
-Below here you will find a list of droids associated with the member, along with the current MOT status. Clicking on a MOT link will take you to the latest MOT of that droid. Clicking on view Droid on the far right will allow you to view the droid details. 
+Below here you will find a list of droids associated with the member, along with the current MOT status. Clicking on a MOT link will take you to the latest MOT of that droid. Clicking on view [[Droid]] on the far right will allow you to view the droid details. 
 
 Next comes the [[Achievements]]. This will list any of the achievements the member has done within the club. 
 
