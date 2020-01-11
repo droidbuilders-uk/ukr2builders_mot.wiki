@@ -4,6 +4,7 @@
 * [[Events]]
 * [[Change Password]]
 * [[Leaderboard]]
+* [[Droid]]
 * [[Topps Droids]]
 * [[Droid statistics]]
 * [[Privacy Policy]]
