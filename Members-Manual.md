@@ -1,5 +1,6 @@
 * [[Logging in]]
 * [[Your Profile]]
+* [[Paying PLI]]
 * [[Events]]
 * [[Change Password]]
 * [[Leaderboard]]
