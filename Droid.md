@@ -22,3 +22,10 @@ On this page you will see all the details regarding your droid.
 * **_Active?_**: Is this a currently active droid (here for admin purposes)
 * **_Last Updated_**: When were the droid details last updated.
 
+To the right of this are three images of the droid. Front, side, and rear. Also, if you have a Topps card then below these three images will be another two with the front and back of your card.
+
+Next on the page are a couple of sections for the MOT testers. To the left are any notes on the droid that the tester feels need to be included, and to the right are all the MOT tests taken for this droid. You can click on the view icon next to the test to see more info. 
+
+At the bottom are two free form text boxes. These are here to allow you to give your droid a back story, and some builder notes. These are used if your profile is marked public for the [Droid Database](https://mot.astromech.info/public/)
+
+At the top of the page is an option to mark your profile as public. If it is public, a subset of the information here is displayed such as back story, builder notes, name of droid, materials, etc. Key things that are _not_ shown are things like value, builder's name, mot status, and any other more sensitive information. If your profile is marked public then a link will be available so you can see what it looks like.
