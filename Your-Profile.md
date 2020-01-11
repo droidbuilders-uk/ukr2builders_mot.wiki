@@ -4,7 +4,7 @@ On this page you can view all the details held by the club
 * _email_: Your current email
 * _County_: County of residence
 * _Postcode_: Postcode/zipcode
-* _Latitude/Longitude_: If a correct post/zip code was supplied on creation, these values will be populated￼
+* _Latitude/Longitude_: If a correct post/zip code was supplied on creation, these values will be populated
 * _Forum Username_: Username used on the forums so we can tell who is chatting
 * _Created On_: Date the member was added to the system
 * _Created By_: Who added the member to the system
