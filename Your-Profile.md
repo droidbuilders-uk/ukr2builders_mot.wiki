@@ -9,7 +9,7 @@ On this page you can view all the details held by the club
 * _Created On_: Date the member was added to the system
 * _Created By_: Who added the member to the system
 * _PLI Cover Last Paid_: Date the PLI cover was paid (valid for one year)
-* _￼Cover Note_: A link to get a pdf of the PLI cover details, personalised to the member with dates of cover
+* _Cover Note_: A link to get a pdf of the PLI cover details, personalised to the member with dates of cover
 * _Last Updated_: When the members details were last updated
 * _ID Link_: QR Code and ID link for PLI status, to be displayed on members badge
 
